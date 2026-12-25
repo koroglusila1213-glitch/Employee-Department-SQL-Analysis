@@ -8,4 +8,3 @@ SQLite practice script covering DDL, DML, filtering, sorting, and `GROUP BY`/`HA
 
 ## Tools
 - SQLite, SQL
-
